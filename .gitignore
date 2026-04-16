@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+
+# IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Android
+local.properties
+*.keystore
+*.jks
+captures/
+.externalNativeBuild/
+
+# Kotlin Multiplatform
+.kotlin/
+kotlin-js-store/
+!/.kotlin/session/
+
+# macOS
+.DS_Store
+
+# Android Studio
+.idea/caches/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/shelf/
+.idea/dictionaries/
+.idea/libraries/
+.idea/runConfigurations/
+
+# Logs
+*.log
